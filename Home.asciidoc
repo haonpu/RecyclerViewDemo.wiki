@@ -1,0 +1,7 @@
+Welcome to the RecyclerViewDemo wiki!
+此demo简单的演示了RecyclerView的使用
+
+
+参考代码
+http://blog.csdn.net/lmj623565791/article/details/45059587
+如有任何版权问题请联系我 haonpu@gmail.com
